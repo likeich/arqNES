@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   release:
-    uses: Arqulation/Arqulators/.github/workflows/release.yml@main
+    uses: likeich/Arqulators/.github/workflows/release.yml@apple-release
     with:
       cores: arq_nes arq_nes_arcade
       macos: true
